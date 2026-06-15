@@ -1,0 +1,33 @@
+# Dependencies
+node_modules
+.agents
+.claude
+
+# Build output
+dist
+dist-ssr
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+
+# Test
+coverage
+
+# Local machine config (AVG TLS workaround — not for the repo)
+.npmrc
